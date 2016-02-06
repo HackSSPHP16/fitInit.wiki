@@ -27,12 +27,3 @@
 * emergency vs scheduled releases
 * * # of dev
 * * ration of dev to lines of code
-
-##THINGS TO DO
-* Research (technical debt time #s) - Ryan
-* Install laraval - Alena
-* Front end - Sabrina
-* Calculatios
-* Testing
-* Config File (JSON) 
-* Github Setup - Troy
